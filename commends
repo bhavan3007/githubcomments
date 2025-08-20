@@ -1,0 +1,12 @@
+git init -- Initializes a new Git repository in the current directory.
+git clone -- Creates a local copy of a remote repository.
+git add -- Stages changes (prepares files to be committed).
+git commit -- Saves staged changes to the local repository with a message.
+git status -- Shows the state of working directory (staged, modified, untracked files).
+git log -- Add flags for customization, e.g. git log --oneline --graph --decorate.
+git branch -- git branch <branch-name> → create a new branch
+git checkout -- git checkout -b <branch-name> → create and switch to a new branch.
+git merge -- Merges the given branch into the current branch.
+git pull -- Fetches changes from the remote repo and merges them into local.
+git push -- Uploads local commits to the remote repository.
+git diff -- git diff --staged → see staged changes , git diff <commit1> <commit2> → compare two commits
